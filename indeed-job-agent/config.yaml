@@ -1,0 +1,49 @@
+candidate:
+  first_name: ""
+  last_name: ""
+  email: ""
+  phone: ""
+  cv_path: "./cv.pdf"
+  linkedin_url: ""
+  years_experience: 0
+  languages:
+    - "Français"
+    - "English"
+
+search:
+  keywords:
+    - "responsable bar"
+    - "barman"
+    - "responsable restaurant"
+    - "responsable de salle"
+    - "maitre d hotel"
+    - "serveur"
+    - "chef de rang"
+    - "sommelier"
+  location: "Paris, France"
+  country_code: "FR"
+  radius_km: 30
+  job_type: "fulltime"
+  min_salary: null
+  max_results_per_keyword: 20
+  exclude_companies: []
+  exclude_keywords_in_title: []
+
+application:
+  max_applications_per_session: 50
+  delay_between_applications_sec: 30
+  skip_if_already_applied: true
+  require_cover_letter: true
+  auto_submit: false
+
+cover_letter:
+  model: "claude-sonnet-4-6"
+  language: "fr"
+  max_length_words: 350
+  tone: "professional"
+  highlight_skills:
+    - "management d'équipe"
+    - "service client"
+    - "gestion des stocks"
+    - "cocktails et mixologie"
+    - "hygiène et sécurité alimentaire"
