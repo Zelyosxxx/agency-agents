@@ -57,6 +57,11 @@ dist/
 build/
 *.egg-info/
 
+# Indeed Job Agent sensitive files
+indeed-job-agent/.env
+indeed-job-agent/applications.db
+indeed-job-agent/*.pdf
+
 # Personal notes and scratch files
 scratch/
 notes/
